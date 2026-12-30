@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Groomify salon platform</title>
+<meta name="claude:search" content="Groomify, a salon management app prototype for beauty salons, barbers and bridal studios. Switch between customer, staff, owner and super admin dashboards to book appointments, run the calendar and till, manage staff, stock, marketing and finance, and ask an AI assistant. Teal interface with a chair-by-chair day board. Similar to salon booking software, POS and CRM.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Marcellus&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app"><header><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#fff"/><path d="M28 12.5A11 11 0 1 0 31 21H21" fill="none" stroke="#01675D" stroke-width="4" stroke-linecap="round"/><path d="M15 17v8M19 25v3M23 25v3M27 25v3" stroke="#c42f50" stroke-width="2" stroke-linecap="round"/></svg>Groomify</div>
+<div id="roles" role="group" aria-label="Dashboard"></div><select id="who" aria-label="Signed in as" data-c="who"></select>
+<div class="end"><button class="b ic" id="theme" data-a="theme"></button><button class="b ic" id="bell" data-a="dlg|inbox" aria-label="Inbox"></button><button class="b" id="ask" data-a="ai">Ask AI</button></div></header>
+<nav id="nav" aria-label="Sections"></nav><main id="main"><h1>Opening today’s board…</h1></main></div>
+<aside id="ai" aria-label="AI assistant"><div class="top row sp"><div><h3 id="ait">Assistant</h3><span id="ais"></span></div><button class="b" data-a="ai">Close</button></div><div id="log" aria-live="polite"></div><div class="sug" id="sug"></div><form id="aif"><input id="aiq" placeholder="English, اردو or Roman Urdu" aria-label="Message" autocomplete="off"><button class="b p">Send</button></form></aside>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="core.js"></script><script src="views.js"></script><script src="app.js"></script>
+</body></html>
